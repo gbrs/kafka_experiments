@@ -85,7 +85,7 @@ def show_statistics():
 
 
 def main():
-    topic_name = 'посылки'
+    topic_name = 'test-topic'
 
     try:
         # Подписываемся на топик

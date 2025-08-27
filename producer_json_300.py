@@ -49,7 +49,7 @@ def generate_message():
 
 # Основной цикл отправки сообщений
 def main():
-    topic_name = 'посылки'  # Название топика
+    topic_name = 'test-topic'  # Название топика
 
     for i in range(300):
         # Генерируем сообщение
